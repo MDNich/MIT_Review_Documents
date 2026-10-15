@@ -6,7 +6,7 @@ The list of documents with respective languages is below (not all are in English
 
 ### Aero-Astro (Course XVI)
 - 16.001 Unified Engineering I: Materials and Structures, Fall 2024, Prof. R. Radovitzky
-    - Languages: `[hu]` (Hungarian)
+    - Languages: `[hu,en]` (Hungarian, English)
 - 16.002 Unified Engineering II: Signals and Systems, Fall 2024, Prof. S. R. Hall
     - Languages: `[fr,en]` (French, English)
 
