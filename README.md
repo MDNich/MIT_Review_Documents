@@ -19,6 +19,9 @@ The list of documents with respective languages is below (not all are in English
     - Languages: `[fr,en]` (French, English)
 - 8.04 Quantum Mechanics I, Spring 2025, Prof. V. Vuletić
     - Languages: `[en]` (English)
+- 8.05 Quantum Mechanics II, Spring 2025, Prof. W. Detmold
+    - Languages: `[ro,en]` (Romanian,English)
+
 
 ### Mathematics (Course XVIII)
 - 18.100A Real Analysis (A), Spring 2023, Prof. J. Zhu
@@ -30,4 +33,3 @@ Disclaimer:
 - I claim no responsibility over the accuracy of the content.
 - All credit is due to the professors whose lecture notes and other content were used in the creation of these documents and/or to cited authors' monographies on said subjects.
 
-If you would like to translate any of these documents, please contact me via Slack.
